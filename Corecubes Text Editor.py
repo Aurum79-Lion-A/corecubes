@@ -53,7 +53,7 @@ You should have received a copy of the GNU General Public License along with thi
 
 
 def resolve_recents_path():
-  # Once programin klasoru, yazilamiyorsa kullanici klasoru.
+  # program folder res
   for folder in (APP_DIR, os.path.expanduser("~")):
     path = os.path.join(folder, RECENTS_NAME)
     try:
